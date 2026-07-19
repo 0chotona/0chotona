@@ -65,9 +65,9 @@ Unity와 C# 기반 게임 클라이언트 프로젝트를 진행하며 객체지
 
 **Projects**
 
-* Project MOL: 직원 배치, 크리쳐 관리, 에너지 추출, 폭주 제압 기반 3D 관리 시뮬레이션
-* TowerZenith: 랜덤 방 탐험, 무기 전환, 인벤토리, 적 AI 기반 3D 로그라이크 액션
-* ArcaneOdyssey: 스킬 성장, 웨이브 스폰, Object Pool 기반 3D 로그라이크 액션
+* [Project MOL](https://github.com/0chotona/ProjectMOL): 직원 배치, 크리쳐 관리, 에너지 추출, 폭주 제압 기반 3D 관리 시뮬레이션
+* [TowerZenith](https://github.com/0chotona/TowerZenith): 랜덤 방 탐험, 무기 전환, 인벤토리, 적 AI 기반 3D 로그라이크 액션
+* [ArcaneOdyssey](https://github.com/0chotona/ArcaneOdyssey): 스킬 성장, 웨이브 스폰, Object Pool 기반 3D 로그라이크 액션
 
 **Tech Stack**
 Unity, C#, ScriptableObject, CSV/TSV Data Loader, NavMeshAgent, Object Pool, Cinemachine
@@ -87,5 +87,5 @@ Unity, C#, ScriptableObject, CSV/TSV Data Loader, NavMeshAgent, Object Pool, Cin
 ## Links
 
 * Portfolio: https://marmalade-centaur-df8.notion.site/PORTFOLIO-3616691aea2e809eab13e9952e05e826
-* Blog: 블로그 링크 입력
+* Blog: https://pika-dev.tistory.com/
 * Email: [eunjongpika@gmail.com](mailto:eunjongpika@gmail.com)
